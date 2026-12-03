@@ -550,7 +550,7 @@
          "id": "edit_mesh_modifier",
          "name": "Edit Poly Modifier [编辑多边形修改器]",
          "tagline": "Edit the mesh via a cache object, applied in real time",
-         "version": "1.0.6",
+         "version": "1.4.0",
          "type": "add-on",
          "maintainer": "RARA",
          "license": [
@@ -564,9 +564,9 @@
          "tags": [
           "Object"
          ],
-         "archive_url": "https://github.com/raracannot/edit_mesh_modifier/releases/download/v1.0.6/edit_mesh_modifier-1.0.6.zip",
-         "archive_size": 182283,
-         "archive_hash": "sha256:5e9d79a6795fdb7cdf748afb9c9f06d08e4e8c17a7d5c5027e07234884458ebe"
+         "archive_url": "https://raw.githubusercontent.com/raracannot/CN_Blender_Tech_Hub_Assets/main/edit_mesh_modifier-1.4.0.zip",
+         "archive_size": 447023,
+         "archive_hash": "sha256:3e7476d28bcebd3a674bdf91b8719fc7c5af77bd543671eb97a0ce00374ae959"
         },
         {
          "schema_version": "1.0.0",
