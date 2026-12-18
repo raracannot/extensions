@@ -84,7 +84,7 @@
     "id": "better_experie",
     "name": "Better_Experie[更好的体验]",
     "tagline": "Improve user experience",
-    "version": "1.2.5",
+    "version": "1.2.6",
     "type": "add-on",
     "maintainer": "来一点咖啡吗",
     "license": [
@@ -107,9 +107,9 @@
      "Text Editor",
      "User Interface"
     ],
-      "archive_url": "https://github.com/raracannot/Better_Experie/releases/download/v1.2.5/better_experie-1.2.5.zip",
-      "archive_size": 889080,
-      "archive_hash": "sha256:d0f4a939f862c38623b9457ddeb9dcb1c54f0b55a72c3a63696da38f64a02e05"
+      "archive_url": "https://github.com/raracannot/Better_Experie/releases/download/v1.2.6/better_experie-1.2.6.zip",
+      "archive_size": 898734,
+      "archive_hash": "sha256:36c2157b41a123a2cb106585ee199d0ad8233607e5aac89b01faa5aeacd8756f"
     },
   {
    "schema_version": "1.0.0",
